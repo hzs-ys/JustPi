@@ -1,0 +1,54 @@
+# ==============================
+# Python cache
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ==============================
+# Pi Infinity Engine output
+# ==============================
+pi_result.txt
+pi_result.txt.tmp
+*.tmp
+*.log
+
+# ==============================
+# IDE and editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+.history/
+
+# ==============================
+# Testing and analysis
+# ==============================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
