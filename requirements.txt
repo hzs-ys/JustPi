@@ -1,0 +1,2 @@
+# Optional GMP acceleration
+gmpy2
