@@ -135,10 +135,6 @@ Press Ctrl+C to stop.
 └── requirements.txt
 ```
 
-## 🤝 贡献
-
-欢迎通过 Issues 和 Pull Requests 提出算法优化、性能改进和功能建议。
-
 ## 📄 License
 
 本项目采用 MIT License 开源许可证。
@@ -146,6 +142,10 @@ Press Ctrl+C to stop.
 This project is licensed under the MIT License.
 
 See the [LICENSE](LICENSE) file for details.
+
+## 🤝 贡献
+
+欢迎通过 Issues 和 Pull Requests 提出算法优化、性能改进和功能建议。
 
 ---
 
